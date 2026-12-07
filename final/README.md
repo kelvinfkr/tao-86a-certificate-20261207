@@ -9,7 +9,7 @@ construction in [stronger](../stronger/README.md) by $15/10^{12}$.
 The nodes, integer auxiliary polynomials, rational hat masses and
 auxiliary weights are byte-for-byte unchanged.
 
-[Construction and analytic reduction](../stronger/PROOF.md) · [Independent audit](audit/verdict.md) · [Exact threshold scan](exact-ladder.jsonl)
+[Construction and analytic reduction](../stronger/PROOF.md) · [Independent audit](audit/verdict.md) · [Exact threshold scan](frozen/exact-ladder.jsonl)
 
 The author-side exact replay closed all 16,410 terminal panels and the
 analytic increasing right tail. The certificate retains the unrefereed
@@ -19,7 +19,7 @@ human verification.
 
 ~~~sh
 shasum -a 256 -c SHA256SUMS
-python3 ../verify.py candidate.cert --workers 4
+python3 ../verify.py frozen/portfolio-final.cert --workers 4
 ~~~
 
 The independent checker needs the two publicly archived parent files and
@@ -30,5 +30,7 @@ mkdir -p audit/public
 parent_url=https://raw.githubusercontent.com/alexanderlvdi/verified-results/fbfaaf3b7cd3bfb419db6e7885b531a00d528b8b/27-smyth-trace-c86/cert
 curl -fLsS "$parent_url/final.cert" -o audit/public/final.cert
 curl -fLsS "$parent_url/final.json" -o audit/public/final.json
-python3 audit/replay.py --certificate candidate.cert --predecessor ../stronger/candidate.cert --precision 192
+python3 audit/replay.py --frozen-dir frozen --prior ../stronger/candidate.cert --precision 192
 ~~~
+
+The independent checker verified 17,371 exact terminal panels.
