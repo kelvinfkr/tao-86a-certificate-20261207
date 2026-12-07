@@ -1,0 +1,740 @@
+{
+  "start": {
+    "checked_utc": "2026-12-07T14:14:00.703992+00:00",
+    "main": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+    "open": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      },
+      {
+        "number": 612,
+        "head": "b025d23f38293485c93e3a1d49867f6cb9e361de",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T13:10:15Z",
+        "title": "1a: record independent replay of [Asm2026] and remove asterisk on 1.36028952297",
+        "url": "https://github.com/teorth/optimizationproblems/pull/612"
+      },
+      {
+        "number": 610,
+        "head": "40c67b3f947f339f33e4497d2c8120e8562e0783",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:17:28Z",
+        "title": "1b: improved upper bound 0.380855629031484898* (N = 301,056, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/610"
+      },
+      {
+        "number": 609,
+        "head": "974bc74510e28d01e9593c2417c60a0be744acfe",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:51Z",
+        "title": "93a: lower bound 0.30294082048036 for positive sign uncertainty",
+        "url": "https://github.com/teorth/optimizationproblems/pull/609"
+      },
+      {
+        "number": 608,
+        "head": "a09b6180a168b77f4c570da6547c1f665665e717",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:40Z",
+        "title": "9a: lower bound 3.258840745097657012703689199287 for Shannon capacity of C7",
+        "url": "https://github.com/teorth/optimizationproblems/pull/608"
+      },
+      {
+        "number": 607,
+        "head": "69d72a47fec87546d6c31ad1e786a3b6bfc513af",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:29Z",
+        "title": "38a: lower bound 2684354560/1021611161 for square-lattice SAW",
+        "url": "https://github.com/teorth/optimizationproblems/pull/607"
+      },
+      {
+        "number": 606,
+        "head": "ad2fd84172adb8ded95df0eb8e9417bb381f702f",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:19Z",
+        "title": "47a: lower bound 1.70700905654208317 for the centered square maximal constant",
+        "url": "https://github.com/teorth/optimizationproblems/pull/606"
+      },
+      {
+        "number": 605,
+        "head": "41aa019fc624edb0a0d4d029f7c64e6c199b898b",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:49:06Z",
+        "title": "1b: upper bound C_1b <= 0.380855628332931628* ([Pang2026], N=4,816,896 D=10^18 exact step function)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/605"
+      },
+      {
+        "number": 604,
+        "head": "8193cfc505c4296d504fb48eed95909152c8eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:27:40Z",
+        "title": "1a: improved upper bound 1.502664613357246* (N = 2,097,152, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/604"
+      },
+      {
+        "number": 603,
+        "head": "4783f11b193a10b033e959119c1febed9762eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T10:48:46Z",
+        "title": "Fix C21b/C21c cross-links and update references",
+        "url": "https://github.com/teorth/optimizationproblems/pull/603"
+      },
+      {
+        "number": 602,
+        "head": "0ad0da9d2992d14ac171114bbe32aeb5e429944e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T09:07:49Z",
+        "title": "Prove C72a equals zero for both character parities in Lean",
+        "url": "https://github.com/teorth/optimizationproblems/pull/602"
+      },
+      {
+        "number": 600,
+        "head": "6d273ba020c012a1f97c5857b78857d6823290dd",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:52:50Z",
+        "title": "39a: upper bound 8 [AHZ2026] (Aiger–Har-Peled–Žužić, arXiv:2611.32334)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/600"
+      },
+      {
+        "number": 599,
+        "head": "85f93f5b3491db2840b6a00f90abcaeb801539e1",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:51:34Z",
+        "title": "34a: upper bound 1 [ILLLR2026] (Inami–Li–Liang–Liu–Romero Acosta, arXiv:2611.13789)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/599"
+      },
+      {
+        "number": 554,
+        "head": "61fc3f03ef4f5f35b972264a607f1f65e437f564",
+        "base": "6fd9131699f328ee0f7a38800d39b98ec17d931c",
+        "state": "open",
+        "updated_at": "2026-12-05T17:34:32Z",
+        "title": "22a: candidate asymptotic upper bound 8.5859* via hexagonal spheromak flux-tube realization",
+        "url": "https://github.com/teorth/optimizationproblems/pull/554"
+      },
+      {
+        "number": 531,
+        "head": "d31ce3b5b98b31191de285c0511e2276296c584b",
+        "base": "8a8e5dcb30960214023bb6597c82504662cbc988",
+        "state": "open",
+        "updated_at": "2026-12-05T03:40:35Z",
+        "title": "71a: drop the asterisk on 6.521851167347822397 (independent Lean 4 proof and dual-interval replay)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/531"
+      }
+    ],
+    "recent": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      }
+    ]
+  },
+  "end": {
+    "checked_utc": "2026-12-07T14:14:12.342796+00:00",
+    "main": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+    "open": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      },
+      {
+        "number": 612,
+        "head": "b025d23f38293485c93e3a1d49867f6cb9e361de",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T13:10:15Z",
+        "title": "1a: record independent replay of [Asm2026] and remove asterisk on 1.36028952297",
+        "url": "https://github.com/teorth/optimizationproblems/pull/612"
+      },
+      {
+        "number": 610,
+        "head": "40c67b3f947f339f33e4497d2c8120e8562e0783",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:17:28Z",
+        "title": "1b: improved upper bound 0.380855629031484898* (N = 301,056, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/610"
+      },
+      {
+        "number": 609,
+        "head": "974bc74510e28d01e9593c2417c60a0be744acfe",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:51Z",
+        "title": "93a: lower bound 0.30294082048036 for positive sign uncertainty",
+        "url": "https://github.com/teorth/optimizationproblems/pull/609"
+      },
+      {
+        "number": 608,
+        "head": "a09b6180a168b77f4c570da6547c1f665665e717",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:40Z",
+        "title": "9a: lower bound 3.258840745097657012703689199287 for Shannon capacity of C7",
+        "url": "https://github.com/teorth/optimizationproblems/pull/608"
+      },
+      {
+        "number": 607,
+        "head": "69d72a47fec87546d6c31ad1e786a3b6bfc513af",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:29Z",
+        "title": "38a: lower bound 2684354560/1021611161 for square-lattice SAW",
+        "url": "https://github.com/teorth/optimizationproblems/pull/607"
+      },
+      {
+        "number": 606,
+        "head": "ad2fd84172adb8ded95df0eb8e9417bb381f702f",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:19Z",
+        "title": "47a: lower bound 1.70700905654208317 for the centered square maximal constant",
+        "url": "https://github.com/teorth/optimizationproblems/pull/606"
+      },
+      {
+        "number": 605,
+        "head": "41aa019fc624edb0a0d4d029f7c64e6c199b898b",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:49:06Z",
+        "title": "1b: upper bound C_1b <= 0.380855628332931628* ([Pang2026], N=4,816,896 D=10^18 exact step function)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/605"
+      },
+      {
+        "number": 604,
+        "head": "8193cfc505c4296d504fb48eed95909152c8eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:27:40Z",
+        "title": "1a: improved upper bound 1.502664613357246* (N = 2,097,152, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/604"
+      },
+      {
+        "number": 603,
+        "head": "4783f11b193a10b033e959119c1febed9762eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T10:48:46Z",
+        "title": "Fix C21b/C21c cross-links and update references",
+        "url": "https://github.com/teorth/optimizationproblems/pull/603"
+      },
+      {
+        "number": 602,
+        "head": "0ad0da9d2992d14ac171114bbe32aeb5e429944e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T09:07:49Z",
+        "title": "Prove C72a equals zero for both character parities in Lean",
+        "url": "https://github.com/teorth/optimizationproblems/pull/602"
+      },
+      {
+        "number": 600,
+        "head": "6d273ba020c012a1f97c5857b78857d6823290dd",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:52:50Z",
+        "title": "39a: upper bound 8 [AHZ2026] (Aiger–Har-Peled–Žužić, arXiv:2611.32334)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/600"
+      },
+      {
+        "number": 599,
+        "head": "85f93f5b3491db2840b6a00f90abcaeb801539e1",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:51:34Z",
+        "title": "34a: upper bound 1 [ILLLR2026] (Inami–Li–Liang–Liu–Romero Acosta, arXiv:2611.13789)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/599"
+      },
+      {
+        "number": 554,
+        "head": "61fc3f03ef4f5f35b972264a607f1f65e437f564",
+        "base": "6fd9131699f328ee0f7a38800d39b98ec17d931c",
+        "state": "open",
+        "updated_at": "2026-12-05T17:34:32Z",
+        "title": "22a: candidate asymptotic upper bound 8.5859* via hexagonal spheromak flux-tube realization",
+        "url": "https://github.com/teorth/optimizationproblems/pull/554"
+      },
+      {
+        "number": 531,
+        "head": "d31ce3b5b98b31191de285c0511e2276296c584b",
+        "base": "8a8e5dcb30960214023bb6597c82504662cbc988",
+        "state": "open",
+        "updated_at": "2026-12-05T03:40:35Z",
+        "title": "71a: drop the asterisk on 6.521851167347822397 (independent Lean 4 proof and dual-interval replay)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/531"
+      }
+    ],
+    "recent": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      }
+    ]
+  },
+  "open_count": 16,
+  "recent_since_utc": "2026-12-07T13:51:00Z",
+  "scanned": [
+    {
+      "number": 614,
+      "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T14:08:13Z",
+      "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/614",
+      "files": [
+        "README.md",
+        "constants/3c.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 613,
+      "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T14:08:11Z",
+      "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/613",
+      "files": [
+        "README.md",
+        "constants/3a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 612,
+      "head": "b025d23f38293485c93e3a1d49867f6cb9e361de",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T13:10:15Z",
+      "title": "1a: record independent replay of [Asm2026] and remove asterisk on 1.36028952297",
+      "url": "https://github.com/teorth/optimizationproblems/pull/612",
+      "files": [
+        "README.md",
+        "constants/1a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 610,
+      "head": "40c67b3f947f339f33e4497d2c8120e8562e0783",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T12:17:28Z",
+      "title": "1b: improved upper bound 0.380855629031484898* (N = 301,056, dual zero-float + Lean 4.36.0)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/610",
+      "files": [
+        "README.md",
+        "constants/1b.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 609,
+      "head": "974bc74510e28d01e9593c2417c60a0be744acfe",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T11:50:51Z",
+      "title": "93a: lower bound 0.30294082048036 for positive sign uncertainty",
+      "url": "https://github.com/teorth/optimizationproblems/pull/609",
+      "files": [
+        "README.md",
+        "constants/93a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 608,
+      "head": "a09b6180a168b77f4c570da6547c1f665665e717",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T11:50:40Z",
+      "title": "9a: lower bound 3.258840745097657012703689199287 for Shannon capacity of C7",
+      "url": "https://github.com/teorth/optimizationproblems/pull/608",
+      "files": [
+        "README.md",
+        "constants/9a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 607,
+      "head": "69d72a47fec87546d6c31ad1e786a3b6bfc513af",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T11:50:29Z",
+      "title": "38a: lower bound 2684354560/1021611161 for square-lattice SAW",
+      "url": "https://github.com/teorth/optimizationproblems/pull/607",
+      "files": [
+        "README.md",
+        "constants/38a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 606,
+      "head": "ad2fd84172adb8ded95df0eb8e9417bb381f702f",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T11:50:19Z",
+      "title": "47a: lower bound 1.70700905654208317 for the centered square maximal constant",
+      "url": "https://github.com/teorth/optimizationproblems/pull/606",
+      "files": [
+        "README.md",
+        "constants/47a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 605,
+      "head": "41aa019fc624edb0a0d4d029f7c64e6c199b898b",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T11:49:06Z",
+      "title": "1b: upper bound C_1b <= 0.380855628332931628* ([Pang2026], N=4,816,896 D=10^18 exact step function)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/605",
+      "files": [
+        "README.md",
+        "constants/1b.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 604,
+      "head": "8193cfc505c4296d504fb48eed95909152c8eef7",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T12:27:40Z",
+      "title": "1a: improved upper bound 1.502664613357246* (N = 2,097,152, dual zero-float + Lean 4.36.0)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/604",
+      "files": [
+        "README.md",
+        "constants/1a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 603,
+      "head": "4783f11b193a10b033e959119c1febed9762eef7",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T10:48:46Z",
+      "title": "Fix C21b/C21c cross-links and update references",
+      "url": "https://github.com/teorth/optimizationproblems/pull/603",
+      "files": [
+        "constants/21b.md",
+        "constants/21c.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 602,
+      "head": "0ad0da9d2992d14ac171114bbe32aeb5e429944e",
+      "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+      "state": "open",
+      "updated_at": "2026-12-07T09:07:49Z",
+      "title": "Prove C72a equals zero for both character parities in Lean",
+      "url": "https://github.com/teorth/optimizationproblems/pull/602",
+      "files": [
+        "README.md",
+        "constants/72a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 600,
+      "head": "6d273ba020c012a1f97c5857b78857d6823290dd",
+      "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+      "state": "open",
+      "updated_at": "2026-12-07T06:52:50Z",
+      "title": "39a: upper bound 8 [AHZ2026] (Aiger–Har-Peled–Žužić, arXiv:2611.32334)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/600",
+      "files": [
+        "README.md",
+        "constants/39a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 599,
+      "head": "85f93f5b3491db2840b6a00f90abcaeb801539e1",
+      "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+      "state": "open",
+      "updated_at": "2026-12-07T06:51:34Z",
+      "title": "34a: upper bound 1 [ILLLR2026] (Inami–Li–Liang–Liu–Romero Acosta, arXiv:2611.13789)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/599",
+      "files": [
+        "README.md",
+        "constants/34a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 554,
+      "head": "61fc3f03ef4f5f35b972264a607f1f65e437f564",
+      "base": "6fd9131699f328ee0f7a38800d39b98ec17d931c",
+      "state": "open",
+      "updated_at": "2026-12-05T17:34:32Z",
+      "title": "22a: candidate asymptotic upper bound 8.5859* via hexagonal spheromak flux-tube realization",
+      "url": "https://github.com/teorth/optimizationproblems/pull/554",
+      "files": [
+        "README.md",
+        "constants/22a.md"
+      ],
+      "86a_matches": []
+    },
+    {
+      "number": 531,
+      "head": "d31ce3b5b98b31191de285c0511e2276296c584b",
+      "base": "8a8e5dcb30960214023bb6597c82504662cbc988",
+      "state": "open",
+      "updated_at": "2026-12-05T03:40:35Z",
+      "title": "71a: drop the asterisk on 6.521851167347822397 (independent Lean 4 proof and dual-interval replay)",
+      "url": "https://github.com/teorth/optimizationproblems/pull/531",
+      "files": [
+        "README.md",
+        "constants/71a.md"
+      ],
+      "86a_matches": []
+    }
+  ],
+  "final_recheck": {
+    "checked_utc": "2026-12-07T14:16:11.251805+00:00",
+    "main": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+    "open": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      },
+      {
+        "number": 612,
+        "head": "b025d23f38293485c93e3a1d49867f6cb9e361de",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T13:10:15Z",
+        "title": "1a: record independent replay of [Asm2026] and remove asterisk on 1.36028952297",
+        "url": "https://github.com/teorth/optimizationproblems/pull/612"
+      },
+      {
+        "number": 610,
+        "head": "40c67b3f947f339f33e4497d2c8120e8562e0783",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:17:28Z",
+        "title": "1b: improved upper bound 0.380855629031484898* (N = 301,056, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/610"
+      },
+      {
+        "number": 609,
+        "head": "974bc74510e28d01e9593c2417c60a0be744acfe",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:51Z",
+        "title": "93a: lower bound 0.30294082048036 for positive sign uncertainty",
+        "url": "https://github.com/teorth/optimizationproblems/pull/609"
+      },
+      {
+        "number": 608,
+        "head": "a09b6180a168b77f4c570da6547c1f665665e717",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:40Z",
+        "title": "9a: lower bound 3.258840745097657012703689199287 for Shannon capacity of C7",
+        "url": "https://github.com/teorth/optimizationproblems/pull/608"
+      },
+      {
+        "number": 607,
+        "head": "69d72a47fec87546d6c31ad1e786a3b6bfc513af",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:29Z",
+        "title": "38a: lower bound 2684354560/1021611161 for square-lattice SAW",
+        "url": "https://github.com/teorth/optimizationproblems/pull/607"
+      },
+      {
+        "number": 606,
+        "head": "ad2fd84172adb8ded95df0eb8e9417bb381f702f",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:50:19Z",
+        "title": "47a: lower bound 1.70700905654208317 for the centered square maximal constant",
+        "url": "https://github.com/teorth/optimizationproblems/pull/606"
+      },
+      {
+        "number": 605,
+        "head": "41aa019fc624edb0a0d4d029f7c64e6c199b898b",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T11:49:06Z",
+        "title": "1b: upper bound C_1b <= 0.380855628332931628* ([Pang2026], N=4,816,896 D=10^18 exact step function)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/605"
+      },
+      {
+        "number": 604,
+        "head": "8193cfc505c4296d504fb48eed95909152c8eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T12:27:40Z",
+        "title": "1a: improved upper bound 1.502664613357246* (N = 2,097,152, dual zero-float + Lean 4.36.0)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/604"
+      },
+      {
+        "number": 603,
+        "head": "4783f11b193a10b033e959119c1febed9762eef7",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T10:48:46Z",
+        "title": "Fix C21b/C21c cross-links and update references",
+        "url": "https://github.com/teorth/optimizationproblems/pull/603"
+      },
+      {
+        "number": 602,
+        "head": "0ad0da9d2992d14ac171114bbe32aeb5e429944e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T09:07:49Z",
+        "title": "Prove C72a equals zero for both character parities in Lean",
+        "url": "https://github.com/teorth/optimizationproblems/pull/602"
+      },
+      {
+        "number": 600,
+        "head": "6d273ba020c012a1f97c5857b78857d6823290dd",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:52:50Z",
+        "title": "39a: upper bound 8 [AHZ2026] (Aiger–Har-Peled–Žužić, arXiv:2611.32334)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/600"
+      },
+      {
+        "number": 599,
+        "head": "85f93f5b3491db2840b6a00f90abcaeb801539e1",
+        "base": "04e4ee6a1893dcc363a922bdc8156509935b7d9e",
+        "state": "open",
+        "updated_at": "2026-12-07T06:51:34Z",
+        "title": "34a: upper bound 1 [ILLLR2026] (Inami–Li–Liang–Liu–Romero Acosta, arXiv:2611.13789)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/599"
+      },
+      {
+        "number": 554,
+        "head": "61fc3f03ef4f5f35b972264a607f1f65e437f564",
+        "base": "6fd9131699f328ee0f7a38800d39b98ec17d931c",
+        "state": "open",
+        "updated_at": "2026-12-05T17:34:32Z",
+        "title": "22a: candidate asymptotic upper bound 8.5859* via hexagonal spheromak flux-tube realization",
+        "url": "https://github.com/teorth/optimizationproblems/pull/554"
+      },
+      {
+        "number": 531,
+        "head": "d31ce3b5b98b31191de285c0511e2276296c584b",
+        "base": "8a8e5dcb30960214023bb6597c82504662cbc988",
+        "state": "open",
+        "updated_at": "2026-12-05T03:40:35Z",
+        "title": "71a: drop the asterisk on 6.521851167347822397 (independent Lean 4 proof and dual-interval replay)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/531"
+      }
+    ],
+    "recent": [
+      {
+        "number": 614,
+        "head": "b2110e8439046ec59ec3d80344c3077c835cc09e",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:13Z",
+        "title": "3c: lower bound 1.6748942113071162302168908054267773235* (two-law 71+71 point base-71 entropy construction)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/614"
+      },
+      {
+        "number": 613,
+        "head": "8edaa0a09222d6a5faafa012b4805ce56b0738ca",
+        "base": "82efea5e49b05f002365c6fb2d52dd1a57e804ad",
+        "state": "open",
+        "updated_at": "2026-12-07T14:08:11Z",
+        "title": "3a: lower bound 1.214181425095* (projected two-variable semigroup cyclic compression)",
+        "url": "https://github.com/teorth/optimizationproblems/pull/613"
+      }
+    ]
+  }
+}
