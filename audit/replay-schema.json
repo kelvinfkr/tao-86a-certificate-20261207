@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "mode": "schema",
+  "prec_bits": 192,
+  "python_flint": "0.9.0",
+  "inputs_sha256": {
+    "candidate.cert": "7075eaff09e1dffc1d96aafeabf6b90ff65cb9513856b9499633877d1ddbb056",
+    "final.cert": "39eab699e81d52a3d9f22e56d3c2b7bc8735167936091892395a92f4b96902a4",
+    "final.json": "6954aa2d7db92fd129067d92159596890cba073b3ad69b9ee441fbfdc630f6b4",
+    "reweight-proposal.json": "ee3626e17f36c8315c5f410485781b0e78b6cebc5c562c8488c150f8e1ca1604"
+  },
+  "same_nodes": 8680,
+  "same_polynomials": 19,
+  "roots": 80,
+  "changed_weights": 19,
+  "changed_masses": 6067,
+  "mix_exact": "17/20 parent + 3/20 rationalized profile",
+  "gain_vs_public": "69/500000000000",
+  "gain_vs_calibration": "1/1000000000000",
+  "nonzero_jumps": [
+    6199,
+    6199
+  ],
+  "controls": {
+    "trailing_data": "trailing tokens",
+    "invalid_rational": "invalid rational",
+    "false_root_singleton": "false root bracket",
+    "nonpositive_polynomial_weight": "nonpositive polynomial weight",
+    "negative_hat_preserving_declared_sum": "negative hat mass",
+    "wrong_declared_sum": "declared mass mismatch",
+    "right_cutoff_below_beta": "tail derivative gate"
+  }
+}

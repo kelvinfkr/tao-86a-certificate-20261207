@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "mode": "points",
+  "prec_bits": 256,
+  "python_flint": "0.9.0",
+  "inputs_sha256": {
+    "candidate.cert": "7075eaff09e1dffc1d96aafeabf6b90ff65cb9513856b9499633877d1ddbb056",
+    "final.cert": "39eab699e81d52a3d9f22e56d3c2b7bc8735167936091892395a92f4b96902a4",
+    "final.json": "6954aa2d7db92fd129067d92159596890cba073b3ad69b9ee441fbfdc630f6b4",
+    "reweight-proposal.json": "ee3626e17f36c8315c5f410485781b0e78b6cebc5c562c8488c150f8e1ca1604"
+  },
+  "tight_point_controls": {
+    "parent_neighbor_positive": {
+      "x_exact": "7196117799923919/26843545600000000",
+      "target_exact": "901112340319/500000000000",
+      "margin": "[5.355322075216014692178127425233109831266571723821e-15 +/- 6.05e-64]"
+    },
+    "parent_witness_negative": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "901112340319/500000000000",
+      "margin": "[-5.33751539288252755476272651424198227389093642624e-15 +/- 1.05e-63]"
+    },
+    "candidate_unresolved_panel_midpoint_positive": {
+      "x_exact": "18422131059/68719476736",
+      "target_exact": "5631952127/3125000000",
+      "margin": "[7.03584760737585302152444924891903814715136836e-18 +/- 4.11e-63]"
+    },
+    "candidate_tighter_target_negative": {
+      "x_exact": "18422147443/68719476736",
+      "target_exact": "5631952127/3125000000",
+      "margin": "[-8.6026470561153117181653391919692810801486204176698e-14 +/- 5.47e-64]"
+    }
+  }
+}
