@@ -1,0 +1,112 @@
+{
+  "status": "PASS",
+  "witness": "portfolio",
+  "certificate_path": "frozen/portfolio.cert",
+  "certificate_sha256": "35a476e7d3a6e90b1f0c84d839e6ccc9bd288128bfe84b933d3ce9fc278eb1f4",
+  "public_parent_sha256": {
+    "final.cert": "39eab699e81d52a3d9f22e56d3c2b7bc8735167936091892395a92f4b96902a4",
+    "final.json": "6954aa2d7db92fd129067d92159596890cba073b3ad69b9ee441fbfdc630f6b4"
+  },
+  "prec_bits": 192,
+  "python_flint": "0.9.0",
+  "target_exact": "1802224680639/1000000000000",
+  "public_target_exact": "3604449361/2000000000",
+  "prior_in_house_target_exact": "901112340319/500000000000",
+  "gain_vs_public_exact": "139/1000000000000",
+  "gain_vs_prior_in_house_exact": "1/1000000000000",
+  "schema": {
+    "marker": "SSSH1",
+    "same_nodes": 8680,
+    "hat_masses": 8678,
+    "same_polynomials": 19,
+    "root_enclosures": 80,
+    "exact_root_singletons": 4,
+    "changed_weights": 19,
+    "changed_masses": 6067,
+    "nonzero_masses": 6067,
+    "support_exact": [
+      "791648371999/17592186044416",
+      "47226223436235/8796093022208"
+    ],
+    "declared_cutoffs_exact": [
+      "1/100",
+      "8"
+    ]
+  },
+  "negative_schema_controls": {
+    "trailing_data": "trailing tokens",
+    "invalid_rational": "invalid rational",
+    "false_root_singleton": "false root bracket",
+    "nonpositive_polynomial_weight": "nonpositive polynomial weight",
+    "negative_hat_preserving_declared_sum": "negative hat mass",
+    "wrong_declared_sum": "declared mass mismatch",
+    "right_cutoff_below_beta": "tail derivative gate"
+  },
+  "mass_exact": "246844240889369727260616854834368355542094003370478977752966810402793235029478468777/461168601842738790400000000000000000000000000000000000000000000000000000000000000000",
+  "nonzero_slope_jumps": 6199,
+  "slope_jump_moments": [
+    "0",
+    "0",
+    "246844240889369727260616854834368355542094003370478977752966810402793235029478468777/230584300921369395200000000000000000000000000000000000000000000000000000000000000000"
+  ],
+  "energy_over_mass": "[-1.092867246463693442103013163495837479e-7 +/- 3.01e-44]",
+  "weighted_log_leading_coefficients": "[1.73664345643462923312839033493563743450658139963400805423e-15 +/- 4.19e-72]",
+  "finite_cover": {
+    "interval": [
+      "0",
+      "8"
+    ],
+    "leaves": 17223,
+    "panels": 34445,
+    "deepest_bisection": 27,
+    "minimum_lower_margin": "[1.62565092703370235093699493524931877589573482392313249807e-15 +/- 3.80e-73]",
+    "critical_panel": [
+      "3539/1024",
+      "7079/2048"
+    ],
+    "coverage_sha256_endpoints_and_dyadic_lower_margins": "69d3f5fde758b03d3a15759315553ab5e0122b05d8e3f5134908bc7a88e8a61e"
+  },
+  "right_tail": {
+    "beta_exact": "627855628952837132995949326953845621665577481389755777752966810402793235029478468777/230584300921369395200000000000000000000000000000000000000000000000000000000000000000",
+    "margin": "[0.5356851553516659234511713577542215238056175 +/- 4.55e-44]"
+  },
+  "public_parent_energy_over_mass": "[-1.092816612949228949518392036500372008e-7 +/- 1.50e-44]",
+  "point_controls": {
+    "candidate_at_target": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "1802224680639/1000000000000",
+      "margin": "[1.68117736446815635910647467734986e-11 +/- 2.60e-44]",
+      "sign": "positive"
+    },
+    "candidate_at_raised_target": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "1802224681639/1000000000000",
+      "margin": "[-9.831882263553184364089352532265014e-10 +/- 2.60e-44]",
+      "sign": "negative"
+    },
+    "unchanged_parent_at_public_target": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "3604449361/2000000000",
+      "margin": "[1.379946624846071174724452372734858e-10 +/- 5.17e-44]",
+      "sign": "positive"
+    },
+    "unchanged_parent_at_prior_calibration": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "1802224680637/1000000000000",
+      "margin": "[9.946624846071174724452372734858e-13 +/- 5.17e-44]",
+      "sign": "positive"
+    },
+    "unchanged_parent_at_prior_in_house_target": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "901112340319/500000000000",
+      "margin": "[-5.3375153928825275547627265142e-15 +/- 5.17e-44]",
+      "sign": "negative"
+    },
+    "unchanged_parent_at_target": {
+      "x_exact": "7196118336794831/26843545600000000",
+      "target_exact": "1802224680639/1000000000000",
+      "margin": "[-1.0053375153928825275547627265142e-12 +/- 5.17e-44]",
+      "sign": "negative"
+    }
+  }
+}
